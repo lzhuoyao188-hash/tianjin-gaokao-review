@@ -1,0 +1,80 @@
+﻿[
+  {
+    "id": "chemistry_advanced_001",
+    "topic": "电化学",
+    "source": "2023天津高考",
+    "region": "tianjin",
+    "question": "以石墨为电极电解 CuSO₄ 溶液，阳极的电极反应式为：",
+    "options": [
+      "A. Cu²⁺ + 2e⁻ → Cu",
+      "B. 2H⁺ + 2e⁻ → H₂↑",
+      "C. 4OH⁻ - 4e⁻ → 2H₂O + O₂↑",
+      "D. Cu - 2e⁻ → Cu²⁺"
+    ],
+    "answer": 2,
+    "analysis": [
+      "电解池阳极发生氧化反应（失电子）",
+      "石墨为惰性电极，阳极不参与反应，溶液中 OH⁻ 在阳极放电：4OH⁻ - 4e⁻ → 2H₂O + O₂↑",
+      "A 项为阴极的还原反应（Cu²⁺ + 2e⁻ → Cu）",
+      "D 项为活泼阳极（铜电极）的反应，石墨不适用"
+    ],
+    "mistakes": [
+      "阴阳极反应方向易混淆：阳极氧化（失电子），阴极还原（得电子）",
+      "惰性电极（石墨、铂）不参与电极反应",
+      "CuSO₄ 溶液中阳离子放电顺序：Cu²⁺ > H⁺，阴离子：OH⁻ > SO₄²⁻"
+    ],
+    "similarIds": ["chemistry_advanced_002"]
+  },
+  {
+    "id": "chemistry_advanced_002",
+    "topic": "电化学",
+    "source": "2022广东高考",
+    "region": "south",
+    "question": "氢氧燃料电池以 KOH 溶液为电解质，负极的电极反应为：",
+    "options": [
+      "A. O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+      "B. H₂ + 2OH⁻ - 2e⁻ → 2H₂O",
+      "C. O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+      "D. H₂ - 2e⁻ → 2H⁺"
+    ],
+    "answer": 1,
+    "analysis": [
+      "燃料电池负极发生氧化反应，燃料 H₂ 在负极失电子",
+      "KOH 为碱性电解质，负极：H₂ + 2OH⁻ - 2e⁻ → 2H₂O",
+      "A 项是正极（O₂）在碱性电解质中的反应",
+      "D 项是酸性电解质中的负极反应，不含 OH⁻"
+    ],
+    "mistakes": [
+      "电极反应式必须与电解质环境匹配（酸性/碱性/熔融）",
+      "燃料电池：负极燃料氧化，正极氧气还原",
+      "碱性环境下负极产物是 H₂O（H₂+2OH⁻-2e⁻→2H₂O）而非 H⁺"
+    ],
+    "similarIds": ["chemistry_advanced_001"]
+  },
+  {
+    "id": "chemistry_advanced_003",
+    "topic": "物质结构",
+    "source": "2021天津南开区三模",
+    "region": "tianjin",
+    "question": "下列分子中，所有原子不可能共平面的是：",
+    "options": [
+      "A. 苯 C₆H₆",
+      "B. 乙烯 C₂H₄",
+      "C. 甲烷 CH₄",
+      "D. 乙炔 C₂H₂"
+    ],
+    "answer": 2,
+    "analysis": [
+      "A 项苯环是平面正六边形结构，所有 C、H 原子共面",
+      "B 项乙烯中 C=C 双键决定 6 个原子共面",
+      "C 项甲烷中 C 为 sp³ 杂化，正四面体结构，H 原子不可能与 C 共面",
+      "D 项乙炔中 C≡C 三键决定 4 个原子共线（共面）"
+    ],
+    "mistakes": [
+      "判断原子共面/共线需先判断中心原子的杂化方式",
+      "sp² 杂化→平面三角形（共面），sp 杂化→直线形（共线），sp³ 杂化→四面体（不共面）",
+      "注意单键可旋转，可能影响原子共面判断"
+    ],
+    "similarIds": ["chemistry_advanced_003"]
+  }
+]

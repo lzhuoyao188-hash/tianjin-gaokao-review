@@ -1,0 +1,103 @@
+﻿[
+  {
+    "id": "chemistry_basic_001",
+    "topic": "化学反应原理",
+    "source": "2023天津和平区一模",
+    "region": "tianjin",
+    "question": "下列反应中，属于氧化还原反应的是：",
+    "options": [
+      "A. CaCO₃ → CaO + CO₂↑（高温）",
+      "B. NaOH + HCl → NaCl + H₂O",
+      "C. 2Na + 2H₂O → 2NaOH + H₂↑",
+      "D. AgNO₃ + NaCl → AgCl↓ + NaNO₃"
+    ],
+    "answer": 2,
+    "analysis": [
+      "氧化还原反应的判断标准：是否有元素化合价变化",
+      "A 项 CaCO₃ 分解：Ca(+2)→Ca(+2)，C(+4)→C(+4)，O(-2)→O(-2)，无变化",
+      "B 项酸碱中和：所有元素化合价均未变",
+      "C 项 Na(0)→Na(+1) 升，H(+1)→H(0) 降，属于氧化还原反应",
+      "D 项沉淀反应：Ag(+1)→Ag(+1)，Cl(-1)→Cl(-1)，无变化"
+    ],
+    "mistakes": [
+      "化合价是否变化是判断的唯一标准，不能凭反应类型判断",
+      "置换反应一定是氧化还原，复分解反应一定不是",
+      "注意单质中元素化合价为 0"
+    ],
+    "similarIds": ["chemistry_basic_002"]
+  },
+  {
+    "id": "chemistry_basic_002",
+    "topic": "化学反应原理",
+    "source": "2024天津河北区一模",
+    "region": "tianjin",
+    "question": "对于可逆反应 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) ΔH<0，下列措施中能使 SO₂ 转化率提高的是：",
+    "options": [
+      "A. 升高温度",
+      "B. 减小压强",
+      "C. 通入过量 O₂",
+      "D. 加入催化剂"
+    ],
+    "answer": 2,
+    "analysis": [
+      "ΔH<0 说明正反应放热，升温平衡逆向移动，SO₂ 转化率降低",
+      "反应物气体分子数：左 3 右 2，减小压强平衡向体积增大方向（逆向）移动",
+      "通入过量 O₂（增加反应物浓度），平衡正向移动，SO₂ 转化率提高",
+      "催化剂只改变速率，不改变平衡位置，转化率不变"
+    ],
+    "mistakes": [
+      "催化剂不改变平衡转化率，只改变反应速率",
+      "勒夏特列原理：增大反应物浓度→平衡向消耗该物质方向移动",
+      "温度和压强对平衡的影响方向取决于 ΔH 和气体分子数变化"
+    ],
+    "similarIds": ["chemistry_basic_001"]
+  },
+  {
+    "id": "chemistry_basic_003",
+    "topic": "有机化学",
+    "source": "2022天津河西区一模",
+    "region": "tianjin",
+    "question": "下列有机物中，能与 NaHCO₃ 溶液反应产生 CO₂ 气体的是：",
+    "options": [
+      "A. 乙醇 C₂H₅OH",
+      "B. 乙酸 CH₃COOH",
+      "C. 乙酸乙酯 CH₃COOC₂H₅",
+      "D. 苯酚 C₆H₅OH"
+    ],
+    "answer": 1,
+    "analysis": [
+      "能与 NaHCO₃ 反应产生 CO₂ 的有机物必须具有羧基（-COOH），且酸性强于 H₂CO₃",
+      "A 项乙醇含有羟基（-OH），不与 NaHCO₃ 反应",
+      "B 项乙酸含羧基，酸性强于 H₂CO₃，能与 NaHCO₃ 反应",
+      "C 项乙酸乙酯是酯类，不与 NaHCO₃ 反应",
+      "D 项苯酚虽含羟基，但酸性弱于 H₂CO₃，不能与 NaHCO₃ 反应产生 CO₂（但能与 NaOH 反应）"
+    ],
+    "mistakes": [
+      "苯酚酸性弱于碳酸，不能与 NaHCO₃ 反应，这是高频考点",
+      "能与 NaHCO₃ 反应是羧基的特征反应",
+      "注意区分能与 NaOH 和 NaHCO₃ 反应的有机物"
+    ],
+    "similarIds": ["chemistry_basic_004"]
+  },
+  {
+    "id": "chemistry_basic_004",
+    "topic": "有机化学",
+    "source": "2021天津南开区一模",
+    "region": "tianjin",
+    "question": "分子式为 C₄H₈ 的烯烃共有（不考虑立体异构）的同分异构体数目为：",
+    "options": ["A. 2种", "B. 3种", "C. 4种", "D. 5种"],
+    "answer": 1,
+    "analysis": [
+      "C₄H₈ 烯烃不饱和度=1，碳骨架可能为直链或支链",
+      "直链：1-丁烯 CH₂=CH-CH₂-CH₃，2-丁烯 CH₃-CH=CH-CH₃",
+      "支链：2-甲基丙烯 (CH₃)₂C=CH₂",
+      "共 3 种同分异构体"
+    ],
+    "mistakes": [
+      "2-丁烯有顺反异构，但题干明确不考虑立体异构",
+      "不要漏掉支链异构体（异丁烯）",
+      "注意区分 C₄H₈ 可能是烯烃也可能是环烷烃"
+    ],
+    "similarIds": ["chemistry_basic_003"]
+  }
+]

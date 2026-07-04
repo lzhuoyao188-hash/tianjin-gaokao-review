@@ -1,0 +1,130 @@
+﻿[
+  {
+    "id": "english_basic_001",
+    "topic": "语法-时态",
+    "source": "2023天津和平区一模",
+    "region": "tianjin",
+    "question": "By the time he arrives at the station, the train ______ for ten minutes.",
+    "options": [
+      "A. has left",
+      "B. had left",
+      "C. will have been away",
+      "D. left"
+    ],
+    "answer": 2,
+    "analysis": [
+      "By the time 引导时间状语从句，主句需要用完成时",
+      "从句为一般现在时 arrives，表示将来，主句要用将来完成时",
+      "leave 是短暂性动词，不能与 for ten minutes 连用，需改用 be away",
+      "C 项 will have been away 正确：将来完成时 + 延续性表达"
+    ],
+    "mistakes": [
+      "短暂性动词（leave, arrive, die 等）不能与段时间 for... 连用",
+      "By the time + 现在时 → 主句用将来完成时",
+      "区分 has left（现在完成）和 will have left（将来完成）"
+    ],
+    "similarIds": ["english_basic_002"]
+  },
+  {
+    "id": "english_basic_002",
+    "topic": "语法-时态",
+    "source": "2024天津河北区一模",
+    "region": "tianjin",
+    "question": "I ______ my homework by the time my mother came back home yesterday.",
+    "options": [
+      "A. have finished",
+      "B. had finished",
+      "C. will finish",
+      "D. finished"
+    ],
+    "answer": 1,
+    "analysis": [
+      "by the time + 过去时 (came) → 主句用过去完成时",
+      "had finished 表示在 came back 之前已经完成的动作",
+      "A 项现在完成时不能与明确的过去时间连用",
+      "D 项一般过去时无法体现先于 came back 完成的顺序"
+    ],
+    "mistakes": [
+      "by the time 从句用过去时，主句必用过去完成时",
+      "过去完成时强调过去的过去，需与另一个过去时间对比"
+    ],
+    "similarIds": ["english_basic_001"]
+  },
+  {
+    "id": "english_basic_003",
+    "topic": "词汇辨析",
+    "source": "2022天津南开区一模",
+    "region": "tianjin",
+    "question": "The government has taken measures to ______ the environmental pollution in this area.",
+    "options": [
+      "A. bring down",
+      "B. bring up",
+      "C. bring out",
+      "D. bring in"
+    ],
+    "answer": 0,
+    "analysis": [
+      "bring down 意为降低、减少，搭配 pollution（污染）表示降低污染",
+      "bring up 意为抚养、提出（话题），与语境不符",
+      "bring out 意为出版、使显现，与 pollution 搭配不当",
+      "bring in 意为引入、赚取，此处语义不通"
+    ],
+    "mistakes": [
+      "bring down = reduce，常用于数据、价格、污染等可降低的对象",
+      "bring up 有两个主要义项：抚养孩子 / 提出话题",
+      "bring in 常见搭配 bring in profits/revenue 带来收入"
+    ],
+    "similarIds": ["english_basic_004"]
+  },
+  {
+    "id": "english_basic_004",
+    "topic": "词汇辨析",
+    "source": "2021天津河东区二模",
+    "region": "tianjin",
+    "question": "The new policy will come into ______ at the beginning of next month.",
+    "options": [
+      "A. effect",
+      "B. affect",
+      "C. effort",
+      "D. afford"
+    ],
+    "answer": 0,
+    "analysis": [
+      "come into effect 是固定搭配，意为生效",
+      "affect 是动词影响，不能用于此名词位",
+      "effort 是名词努力，不与 come into 搭配",
+      "afford 是动词负担得起，不能用于此"
+    ],
+    "mistakes": [
+      "effect (n.) / affect (v.) 是高频易混词",
+      "come into effect = take effect = 生效",
+      "形近词 effect/effort/affect/afford 要区分词性和含义"
+    ],
+    "similarIds": ["english_basic_003"]
+  },
+  {
+    "id": "english_basic_005",
+    "topic": "阅读理解",
+    "source": "2023天津红桥区一模",
+    "region": "tianjin",
+    "question": "阅读下文：<br><br>Scientists have discovered that dolphins use unique whistle sounds to identify each other, much like humans use names. Each dolphin develops its own signature whistle early in life, and other dolphins can recognize and remember these whistles for decades.<br><br>According to the passage, dolphins use whistles to:",
+    "options": [
+      "A. warn others of danger",
+      "B. attract mates during breeding season",
+      "C. identify individual dolphins",
+      "D. locate food sources in the ocean"
+    ],
+    "answer": 2,
+    "analysis": [
+      "第一句明确说 dolphins use unique whistle sounds to identify each other",
+      "题干问 whistles 的用途，与文中 identify 对应",
+      "其他三项（警告危险、吸引配偶、定位食物）文中均未提及"
+    ],
+    "mistakes": [
+      "阅读理解题答案往往在文中可直接定位，不要联想",
+      "题目问文章中的信息，不是问背景知识",
+      "注意 much like humans use names 是用来帮助理解的类比"
+    ],
+    "similarIds": ["english_basic_005"]
+  }
+]

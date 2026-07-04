@@ -1,0 +1,80 @@
+﻿[
+  {
+    "id": "english_advanced_001",
+    "topic": "完形填空",
+    "source": "2020天津高考",
+    "region": "tianjin",
+    "question": "It was a cold winter morning. The old man was walking along the street when he suddenly ______ a wallet on the ground.",
+    "options": [
+      "A. came across",
+      "B. came about",
+      "C. came through",
+      "D. came apart"
+    ],
+    "answer": 0,
+    "analysis": [
+      "come across 意为偶然遇见、偶然发现，与语境中突然看到钱包吻合",
+      "come about 意为发生、产生，主语通常为事件",
+      "come through 意为经历……而幸存、传来（消息）",
+      "come apart 意为散开、破碎"
+    ],
+    "mistakes": [
+      "come across = run into = encounter 偶然遇见/发现",
+      "come about 主语常为事件而非人：How did it come about?",
+      "完形填空中动词短语辨析需同时考虑语义和主语搭配"
+    ],
+    "similarIds": ["english_advanced_002"]
+  },
+  {
+    "id": "english_advanced_002",
+    "topic": "完形填空",
+    "source": "2022广东高考",
+    "region": "south",
+    "question": "Despite numerous setbacks, the team never ______ hope and eventually succeeded in their mission.",
+    "options": [
+      "A. gave away",
+      "B. gave off",
+      "C. gave up",
+      "D. gave out"
+    ],
+    "answer": 2,
+    "analysis": [
+      "give up hope 是固定搭配，意为放弃希望",
+      "give away 意为赠送、泄露（秘密）",
+      "give off 意为发出（气味、光、热等）",
+      "give out 意为分发、耗尽、精疲力竭"
+    ],
+    "mistakes": [
+      "give up + 名词 = 放弃某物；give up + doing = 放弃做某事",
+      "give away 的两个主要义项：赠送 / 泄露",
+      "give out 表示物耗尽或人筋疲力尽，主语有区别"
+    ],
+    "similarIds": ["english_advanced_001"]
+  },
+  {
+    "id": "english_advanced_003",
+    "topic": "虚拟语气",
+    "source": "2021天津南开区三模",
+    "region": "tianjin",
+    "question": "If I ______ you, I would not miss such a valuable opportunity.",
+    "options": [
+      "A. am",
+      "B. was",
+      "C. were",
+      "D. have been"
+    ],
+    "answer": 2,
+    "analysis": [
+      "此句为与现在事实相反的虚拟语气",
+      "条件句中 be 动词一律用 were（不管主语人称）",
+      "was 虽在日常口语中可见，但语法规范要求 were",
+      "主句 would not miss 已提示这是虚拟语气结构"
+    ],
+    "mistakes": [
+      "虚拟语气中 if I were 不可写成 if I was（标准用法）",
+      "If I were you 是最常见的虚拟语气句型",
+      "区分三种虚拟：现在（did/were → would do）、过去（had done → would have done）、将来（were to do/should do → would do）"
+    ],
+    "similarIds": ["english_advanced_003"]
+  }
+]
